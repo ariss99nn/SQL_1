@@ -1,0 +1,44 @@
+body {
+    font-family: Arial;
+    background: #f5f5f5;
+    padding: 20px;
+}
+
+#filtros {
+    margin-bottom: 20px;
+}
+
+#filtros input, #filtros select {
+    padding: 5px;
+    margin-right: 10px;
+}
+
+.productos {
+    list-style: none;
+    padding: 0;
+}
+
+.item {
+    background: white;
+    padding: 10px;
+    margin-bottom: 10px;
+    border-radius: 6px;
+    border: 1px solid #ddd;
+}
+
+.paginacion a {
+    padding: 6px 10px;
+    margin-right: 5px;
+    background: #eee;
+    text-decoration: none;
+    border-radius: 4px;
+}
+
+.paginacion a.actual {
+    background: #333;
+    color: white;
+}
+button a {
+    text-decoration: none;
+    color: black;
+}
